@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Saipavithran MD — B.E. Computer Science student and Full Stack Web Development Intern at Codomax Digital Solutions."
+  />
+  <title>Saipavithran MD | Full Stack Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Saipavithran MD Home">
+        <span class="brand-mark">&lt;SP /&gt;</span>
+        <span class="brand-name">Saipavithran MD</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle light and dark theme"
+          title="Toggle theme"
+        >
+          <span class="theme-icon" id="themeIcon">☀️</span>
+        </button>
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Hire / Connect</a>
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero section">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Full Stack Web Development Intern @ Codomax Digital Solutions
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Saipavithran MD</span>
+          </h1>
+          <p class="hero-subtitle">
+            I build <span class="typed-role" id="typedRole">responsive web applications</span>
+            <span class="cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-description">
+            B.E. Computer Science student passionate about crafting clean user interfaces,
+            scalable REST APIs, and database-driven full-stack applications using HTML, CSS,
+            JavaScript, React.js, Node.js, Express.js, and MySQL.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#contact" class="btn btn-outline">Get In Touch</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <span class="metric-value">B.E. CSE</span>
+              <span class="metric-label">Computer Science</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">4+</span>
+              <span class="metric-label">Core Web Projects</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">MERN / SQL</span>
+              <span class="metric-label">Full Stack Focus</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="code-window">
+            <div class="code-window-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="file-tab">developer.profile.js</span>
+            </div>
+            <pre class="code-body"><code><span class="kw">const</span> <span class="var">developer</span> = {
+  <span class="prop">name</span>: <span class="str">"Saipavithran MD"</span>,
+  <span class="prop">degree</span>: <span class="str">"B.E. Computer Science"</span>,
+  <span class="prop">role</span>: <span class="str">"Full Stack Web Intern"</span>,
+  <span class="prop">company</span>: <span class="str">"Codomax Digital Solutions"</span>,
+  <span class="prop">stack</span>: [
+    <span class="str">"HTML5"</span>, <span class="str">"CSS3"</span>, <span class="str">"JavaScript"</span>,
+    <span class="str">"React.js"</span>, <span class="str">"Node.js"</span>, <span class="str">"Express.js"</span>, <span class="str">"MySQL"</span>
+  ],
+  <span class="prop">availableForWork</span>: <span class="bool">true</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01. About Me</span>
+          <h2 class="section-title">Turning Ideas Into Reliable Software</h2>
+          <p class="section-subtitle">
+            A quick overview of my background, engineering mindset, and current internship focus.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I am <strong>Saipavithran MD</strong>, an undergraduate <strong>B.E. Computer Science</strong>
+              student and currently a <strong>Full Stack Web Development Intern at Codomax Digital Solutions</strong>.
+              I enjoy breaking down real-world workflows into clean, accessible frontend experiences
+              backed by well-structured REST APIs and relational databases.
+            </p>
+            <p>
+              My focus is writing maintainable code, designing responsive mobile-first layouts,
+              and continuously learning modern web architecture patterns across frontend and backend systems.
+            </p>
+            <div class="about-badges">
+              <span class="chip">Problem Solver</span>
+              <span class="chip">Clean UI/UX</span>
+              <span class="chip">REST API Design</span>
+              <span class="chip">Database Modeling</span>
+            </div>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="highlight-item glass-card">
+              <div class="highlight-icon">💼</div>
+              <div>
+                <h4>Internship Experience</h4>
+                <p>Full Stack Web Development Intern at Codomax Digital Solutions (Dec 2026 – Jan 2027).</p>
+              </div>
+            </div>
+            <div class="highlight-item glass-card">
+              <div class="highlight-icon">⚡</div>
+              <div>
+                <h4>Frontend Craftsmanship</h4>
+                <p>Building interactive SPAs and responsive interfaces using semantic HTML5, modern CSS, ES6+, and React.js.</p>
+              </div>
+            </div>
+            <div class="highlight-item glass-card">
+              <div class="highlight-icon">🗄️</div>
+              <div>
+                <h4>Backend & Databases</h4>
+                <p>Developing Express.js REST APIs with validation, error handling, and persistent MySQL storage.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02. Education</span>
+          <h2 class="section-title">Academic Background & Training</h2>
+          <p class="section-subtitle">
+            Formal computer science foundation complemented by industry-oriented internship training.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2023 – 2027 (Expected)</span>
+                <span class="timeline-badge">Undergraduate</span>
+              </div>
+              <h3>B.E. in Computer Science and Engineering</h3>
+              <p class="timeline-org">Bachelor of Engineering • Computer Science</p>
+              <p class="timeline-desc">
+                Core coursework in Data Structures & Algorithms, Database Management Systems (DBMS),
+                Operating Systems, Computer Networks, Object-Oriented Programming, and Web Technologies.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-date">Dec 2026 – Jan 2027</span>
+                <span class="timeline-badge accent">Internship</span>
+              </div>
+              <h3>Full Stack Web Development Internship</h3>
+              <p class="timeline-org">Codomax Digital Solutions • Virtual Internship Program</p>
+              <p class="timeline-desc">
+                Hands-on 4-week engineering program covering responsive Portfolio UI, React Student Management SPA,
+                Node.js & Express.js REST APIs with MySQL, and full-stack integration tested via Postman.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2021 – 2023</span>
+                <span class="timeline-badge">High School</span>
+              </div>
+              <h3>Higher Secondary Education (Class XII – Computer Science)</h3>
+              <p class="timeline-org">Mathematics, Physics, Chemistry & Computer Science</p>
+              <p class="timeline-desc">
+                Built strong analytical foundations in mathematics, problem solving, and introductory programming.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03. Technical Skills</span>
+          <h2 class="section-title">Technologies & Tools I Work With</h2>
+          <p class="section-subtitle">
+            Filter by domain to inspect my core technical capabilities.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Skill categories">
+          <button type="button" class="filter-btn active" data-skill-filter="all">All Skills</button>
+          <button type="button" class="filter-btn" data-skill-filter="frontend">Frontend</button>
+          <button type="button" class="filter-btn" data-skill-filter="backend">Backend</button>
+          <button type="button" class="filter-btn" data-skill-filter="database">Database & Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Frontend -->
+          <div class="skill-card glass-card reveal" data-skill-category="frontend">
+            <div class="skill-header">
+              <span class="skill-name">HTML5 & Semantic Markup</span>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92%"></div></div>
+            <p class="skill-note">Accessible structure, SEO metadata, forms & responsive layouts.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal" data-skill-category="frontend">
+            <div class="skill-header">
+              <span class="skill-name">CSS3, Flexbox & Grid</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+            <p class="skill-note">Modern theming, CSS variables, animations & mobile-first breakpoints.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal" data-skill-category="frontend">
+            <div class="skill-header">
+              <span class="skill-name">JavaScript (ES6+)</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88%"></div></div>
+            <p class="skill-note">DOM manipulation, Fetch API, async/await, and modular logic.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal" data-skill-category="frontend">
+            <div class="skill-header">
+              <span class="skill-name">React.js</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+            <p class="skill-note">Reusable components, Hooks, props/state management & form validation.</p>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-card glass-card reveal" data-skill-category="backend">
+            <div class="skill-header">
+              <span class="skill-name">Node.js</span>
+              <span class="skill-pct">84%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="84%"></div></div>
+            <p class="skill-note">Event-driven server runtime, environment config & modular services.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal" data-skill-category="backend">
+            <div class="skill-header">
+              <span class="skill-name">Express.js & REST APIs</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+            <p class="skill-note">RESTful routing, middleware, CRUD controllers & structured JSON errors.</p>
+          </div>
+
+          <!-- Database & Tools -->
+          <div class="skill-card glass-card reveal" data-skill-category="database">
+            <div class="skill-header">
+              <span class="skill-name">MySQL & Relational Design</span>
+              <span class="skill-pct">83%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="83%"></div></div>
+            <p class="skill-note">Schema design, parameterized queries, constraints & connection pooling.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal" data-skill-category="database">
+            <div class="skill-header">
+              <span class="skill-name">Git, GitHub & Postman</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88%"></div></div>
+            <p class="skill-note">Version control workflows, API testing collections & documentation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04. Projects</span>
+          <h2 class="section-title">Featured Engineering Projects</h2>
+          <p class="section-subtitle">
+            Practical applications built with clean architecture, validation, and responsive design.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Project categories">
+          <button type="button" class="filter-btn active" data-project-filter="all">All</button>
+          <button type="button" class="filter-btn" data-project-filter="frontend">Frontend</button>
+          <button type="button" class="filter-btn" data-project-filter="backend">Backend</button>
+          <button type="button" class="filter-btn" data-project-filter="fullstack">Full Stack</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card glass-card reveal" data-project-category="frontend">
+            <div class="project-top">
+              <span class="project-type">Frontend • Week 1</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Personal Developer Portfolio Website</h3>
+            <p>
+              Responsive multi-section developer portfolio featuring dark/light theme persistence,
+              smooth scroll navigation, skill/project filters, and validated contact messaging.
+            </p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn btn-sm btn-outline project-detail-btn"
+                data-title="Personal Developer Portfolio Website"
+                data-stack="HTML5, CSS3 (Grid/Flexbox), Vanilla JavaScript (ES6+)"
+                data-summary="Designed and developed a mobile-first portfolio website with IntersectionObserver reveal animations, scroll-spy active navigation, theme persistence via localStorage, and accessible contact validation."
+              >
+                Project Details
+              </button>
+              <a href="#home" class="project-link">Live View ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-project-category="frontend">
+            <div class="project-top">
+              <span class="project-type">React SPA • Week 2</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Student Registration & Management App</h3>
+            <p>
+              Modular React.js application supporting student registration, live search & department filtering,
+              inline edit mode, delete confirmation, and strict field-level form validation.
+            </p>
+            <div class="project-tags">
+              <span>React.js</span>
+              <span>Hooks</span>
+              <span>CSS3</span>
+            </div>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn btn-sm btn-outline project-detail-btn"
+                data-title="Student Registration & Management App"
+                data-stack="React.js, Vite, Component Props & State, LocalStorage"
+                data-summary="Architected using modular React components (Header, StatsCards, StudentForm, SearchFilterBar, StudentTable, Modal). Implements create, read, update, delete, search, and validation rules."
+              >
+                Project Details
+              </button>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-project-category="backend">
+            <div class="project-top">
+              <span class="project-type">REST API • Week 3</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Student Management REST API</h3>
+            <p>
+              Production-structured Node.js and Express.js backend connected to MySQL with connection pooling,
+              input validation, search queries, and full Postman test coverage.
+            </p>
+            <div class="project-tags">
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MySQL</span>
+              <span>Postman</span>
+            </div>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn btn-sm btn-outline project-detail-btn"
+                data-title="Student Management REST API"
+                data-stack="Node.js, Express.js, MySQL2, Postman Collection"
+                data-summary="Implements POST /api/students, GET /api/students (with search & pagination), GET /api/students/:id, PUT /api/students/:id, and DELETE /api/students/:id with parameterized SQL queries."
+              >
+                Project Details
+              </button>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-project-category="fullstack">
+            <div class="project-top">
+              <span class="project-type">Full Stack • Capstone</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Full Stack Student Management System</h3>
+            <p>
+              End-to-end integration connecting the React.js frontend with the Express.js + MySQL REST API
+              for persistent student enrollment, search, editing, and real-time analytics.
+            </p>
+            <div class="project-tags">
+              <span>React.js</span>
+              <span>Express.js</span>
+              <span>MySQL</span>
+            </div>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn btn-sm btn-outline project-detail-btn"
+                data-title="Full Stack Student Management System"
+                data-stack="React.js + Node.js + Express.js + MySQL"
+                data-summary="Unifies the React management dashboard with the MySQL-backed REST API using clean service modules, optimistic error handling, CORS setup, and environment configuration."
+              >
+                Project Details
+              </button>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05. Contact</span>
+          <h2 class="section-title">Let's Connect & Collaborate</h2>
+          <p class="section-subtitle">
+            Open to internship opportunities, collaborative software projects, and technical discussions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card glass-card">
+              <h3>Contact Information</h3>
+              <p class="contact-intro">
+                Feel free to reach out using the form or via my developer profiles below.
+              </p>
+
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-label">Developer</span>
+                  <strong>Saipavithran MD</strong>
+                </li>
+                <li>
+                  <span class="contact-label">Education</span>
+                  <strong>B.E. Computer Science</strong>
+                </li>
+                <li>
+                  <span class="contact-label">Location</span>
+                  <strong>Tamil Nadu, India</strong>
+                </li>
+                <li>
+                  <span class="contact-label">Internship</span>
+                  <strong>Codomax Digital Solutions</strong>
+                </li>
+              </ul>
+
+              <div class="social-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+                <a href="mailto:saipavithran@example.com" class="social-pill">Email</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="contactName">Full Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Enter your name" required />
+              <small class="error-msg" id="nameError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required />
+              <small class="error-msg" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="Project / Internship Inquiry" required />
+              <small class="error-msg" id="subjectError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+              <small class="error-msg" id="messageError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="currentYear"></span> Saipavithran MD. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-to-top" id="backToTop">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box glass-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="section-tag">Project Overview</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p class="modal-stack" id="modalStack"></p>
+      <p class="modal-summary" id="modalSummary"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
